@@ -1,4 +1,4 @@
-export type ToolStatus = "in-progress" | "planned";
+export type ToolStatus = "live" | "in-progress" | "planned";
 
 export type CategoryId = "money" | "daily-life" | "housing";
 
@@ -51,7 +51,7 @@ export const tools: Tool[] = [
     description:
       "Answer a few questions and see the provincial, federal and municipal programs you may qualify for, sorted by deadline, with links to apply.",
     category: "money",
-    status: "in-progress",
+    status: "live",
     icon: "gift",
     highlights: [
       "Provincial, federal, Calgary and Edmonton programs",

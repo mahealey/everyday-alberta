@@ -9,6 +9,10 @@ const accent = {
 } as const;
 
 export function StatusBadge({ status }: { status: Tool["status"] }) {
+  if (status === "live")
+    return (
+      <span className="rounded-full bg-sky-700 px-2.5 py-1 text-xs font-semibold text-white">Ready to use</span>
+    );
   return status === "in-progress" ? (
     <span className="inline-flex items-center gap-1.5 rounded-full bg-pine-50 px-2.5 py-1 text-xs font-semibold text-pine-700">
       <span className="h-1.5 w-1.5 rounded-full bg-pine-600" aria-hidden="true" />
@@ -36,7 +40,7 @@ export function ToolCard({ tool }: { tool: Tool }) {
       <h3 className="mt-5 text-lg font-semibold text-ink group-hover:text-sky-700">{tool.name}</h3>
       <p className="mt-1.5 text-sm leading-relaxed text-ink-soft">{tool.tagline}</p>
       <span className="mt-auto pt-5 text-sm font-semibold text-sky-700">
-        Learn more <span aria-hidden="true" className="inline-block transition group-hover:translate-x-0.5">→</span>
+        {tool.status === "live" ? "Open tool" : "Learn more"} <span aria-hidden="true" className="inline-block transition group-hover:translate-x-0.5">→</span>
       </span>
     </Link>
   );

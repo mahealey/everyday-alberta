@@ -6,7 +6,7 @@ import { StatusBadge } from "@/components/tool-card";
 import { categories, getTool, tools } from "@/lib/tools";
 
 export function generateStaticParams() {
-  return tools.map((t) => ({ slug: t.slug }));
+  return tools.filter((t) => t.status !== "live").map((t) => ({ slug: t.slug }));
 }
 
 export async function generateMetadata({ params }: PageProps<"/tools/[slug]">): Promise<Metadata> {
