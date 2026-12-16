@@ -66,7 +66,7 @@ export const tools: Tool[] = [
     description:
       "Compare the regulated rate with retailers' fixed-rate deals for your power and natural gas usage, and get a heads-up before your contract renews.",
     category: "money",
-    status: "in-progress",
+    status: "live",
     icon: "bolt",
     highlights: [
       "Electricity and natural gas",
