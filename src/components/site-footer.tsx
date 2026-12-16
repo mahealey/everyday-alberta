@@ -4,7 +4,7 @@ import { categories, tools } from "@/lib/tools";
 
 export function SiteFooter() {
   return (
-    <footer className="mt-24 bg-sky-900 text-sky-100">
+    <footer className="print:hidden mt-24 bg-sky-900 text-sky-100">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-[1.4fr_repeat(3,1fr)]">
         <div>
           <div className="flex items-center gap-2 font-display text-lg font-bold text-white">

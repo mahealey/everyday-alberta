@@ -4,7 +4,7 @@ import { categories } from "@/lib/tools";
 
 export function SiteHeader() {
   return (
-    <header className="sticky top-0 z-40 border-b border-line/80 bg-white/85 backdrop-blur">
+    <header className="print:hidden sticky top-0 z-40 border-b border-line/80 bg-white/85 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
         <Link href="/" className="flex items-center gap-2.5 font-display text-lg font-bold text-sky-800">
           <WildRoseMark className="h-8 w-8" />

@@ -147,7 +147,7 @@ export const tools: Tool[] = [
     description:
       "Plain-language tenancy rules, a move-in and move-out photo log, rent increase notice checks and template letters.",
     category: "housing",
-    status: "planned",
+    status: "live",
     icon: "key",
     highlights: ["Tenancy rules explained", "Photo log", "Template letters"],
   },
