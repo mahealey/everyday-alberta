@@ -158,7 +158,7 @@ export const tools: Tool[] = [
     description:
       "Compare the true monthly cost of a first home across Calgary, Edmonton, Red Deer, Lethbridge and smaller towns, including property tax, utilities and commute.",
     category: "housing",
-    status: "planned",
+    status: "live",
     icon: "home",
     highlights: ["Property tax and utilities", "Commute costs", "City comparisons"],
   },
