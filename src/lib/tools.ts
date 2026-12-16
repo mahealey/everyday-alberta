@@ -136,9 +136,9 @@ export const tools: Tool[] = [
     description:
       "Internet options, shared rides into the city, mobile services and local swap and sell boards for rural and small-town residents.",
     category: "daily-life",
-    status: "planned",
+    status: "live",
     icon: "tower",
-    highlights: ["Internet options", "Ride sharing", "Swap and sell boards"],
+    highlights: ["Internet options", "Buses and trip costs", "Local services"],
   },
   {
     slug: "renters-toolkit",
