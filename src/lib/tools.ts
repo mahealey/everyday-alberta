@@ -103,7 +103,7 @@ export const tools: Tool[] = [
     description:
       "Road conditions, chinook and blizzard forecasts and highway cameras rolled into one simple answer for Highway 2, the QE2 and mountain passes.",
     category: "daily-life",
-    status: "planned",
+    status: "live",
     icon: "snow",
     highlights: ["Road conditions", "Chinook and blizzard alerts", "Highway cameras"],
   },
@@ -114,7 +114,7 @@ export const tools: Tool[] = [
     description:
       "Neighbourhood-level air quality and evacuation alerts, with a family check-in feature and a go-bag checklist.",
     category: "daily-life",
-    status: "planned",
+    status: "live",
     icon: "smoke",
     highlights: ["Air quality by neighbourhood", "Evacuation alerts", "Go-bag checklist"],
   },
