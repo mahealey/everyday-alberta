@@ -123,9 +123,9 @@ export const tools: Tool[] = [
     name: "Healthcare Navigator",
     tagline: "The fastest right place for care.",
     description:
-      "Find the fastest care option for your problem: pharmacist, walk-in clinic, Health Link 811, urgent care or emergency, plus family doctors taking new patients.",
+      "Find the fastest care option for your problem: pharmacist, Health Link 811, family doctor, urgent care or emergency, plus wait times and family doctors taking new patients.",
     category: "daily-life",
-    status: "planned",
+    status: "live",
     icon: "health",
     highlights: ["Care options by symptom", "Wait times", "Doctors accepting patients"],
   },
