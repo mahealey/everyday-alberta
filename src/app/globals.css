@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+/*
+ * Everyday Alberta palette
+ * sky    – big prairie sky blue (primary)
+ * rose   – wild rose pink (accent)
+ * wheat  – wheat-field gold (highlight)
+ * pine   – foothills green (success)
+ * ink    – deep night-sky navy (text)
+ * snow   – off-white background
+ */
+@theme inline {
+  --color-sky-50: #eef6fd;
+  --color-sky-100: #d6e9fa;
+  --color-sky-200: #a9d1f3;
+  --color-sky-500: #2b86d6;
+  --color-sky-600: #1468b4;
+  --color-sky-700: #0b4f8a;
+  --color-sky-800: #0a3d6b;
+  --color-sky-900: #0a2a49;
+
+  --color-rose-50: #fdf0f5;
+  --color-rose-100: #fadbe7;
+  --color-rose-500: #d6336c;
+  --color-rose-600: #b8245a;
+  --color-rose-700: #941c48;
+
+  --color-wheat-50: #fdf8ec;
+  --color-wheat-100: #faedc9;
+  --color-wheat-300: #f2c96a;
+  --color-wheat-400: #e8b04b;
+  --color-wheat-700: #8a5a0b;
+
+  --color-pine-50: #edf7f1;
+  --color-pine-600: #1f7a4d;
+  --color-pine-700: #17603c;
+
+  --color-ink: #0f1b2d;
+  --color-ink-soft: #46546a;
+  --color-snow: #f7f9fc;
+  --color-line: #dfe6ef;
+
+  --font-sans: var(--font-figtree);
+  --font-display: var(--font-fraunces);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  background: var(--color-snow);
+  color: var(--color-ink);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-rose-500);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
