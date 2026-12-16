@@ -81,7 +81,7 @@ export const tools: Tool[] = [
     description:
       "Understand your auto and home coverage, track renewal dates, and get reminders to shop around, plus hail-season prep for Calgary's hail alley.",
     category: "money",
-    status: "planned",
+    status: "live",
     icon: "shield",
     highlights: ["Plain-language explainers", "Renewal tracking", "Hail-season reminders"],
   },
